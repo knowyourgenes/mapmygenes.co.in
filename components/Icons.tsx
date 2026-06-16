@@ -6,7 +6,7 @@ const base = {
   strokeLinejoin: "round" as const,
 };
 
-// A "library of tiles" mark — three content tiles plus one gene dot —
+// A "library of tiles" mark - three content tiles plus one gene dot -
 // white on the coral badge. Reads as a browsable genetics library.
 export function LogoMark({ size = 20 }: { size?: number }) {
   return (

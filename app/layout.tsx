@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s · mapmygenes.co.in",
   },
   description:
-    "A browsable, streaming-style library of genetics — short, answer-first reads about food, fitness, sleep, family health and the basics, written for South Asian biology. Free for everyone.",
+    "A browsable, streaming-style library of genetics - short, answer-first reads about food, fitness, sleep, family health and the basics, written for South Asian biology. Free for everyone.",
 };
 
 export default function RootLayout({

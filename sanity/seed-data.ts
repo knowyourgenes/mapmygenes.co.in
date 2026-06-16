@@ -130,9 +130,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Ananya Rao, clinical geneticist (12 yrs)",
     sources: [
-      "Frayling TM et al., Science 2007 — FTO and body weight",
-      "Loos RJF, Yeo GSH, Nature Reviews Endocrinology 2014 — FTO biology",
-      "ICMR-INDIAB studies — insulin resistance and metabolic risk in Indians",
+      "Frayling TM et al., Science 2007 - FTO and body weight",
+      "Loos RJF, Yeo GSH, Nature Reviews Endocrinology 2014 - FTO biology",
+      "ICMR-INDIAB studies - insulin resistance and metabolic risk in Indians",
     ],
     faqs: [
       {
@@ -177,9 +177,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Vikram Kulkarni, medical geneticist (11 yrs)",
     sources: [
-      "WHO — iron deficiency anaemia prevalence in India",
-      "Benyamin B et al., Nature Communications 2014 — TMPRSS6 and iron status",
-      "ICMR National Nutrition guidance — B12 and folate in Indian diets",
+      "WHO - iron deficiency anaemia prevalence in India",
+      "Benyamin B et al., Nature Communications 2014 - TMPRSS6 and iron status",
+      "ICMR National Nutrition guidance - B12 and folate in Indian diets",
     ],
     faqs: [
       {
@@ -224,9 +224,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Meera Nair, pharmacogenomics specialist (9 yrs)",
     sources: [
-      "Cornelis MC et al., JAMA 2006 — CYP1A2, caffeine and metabolism",
-      "Retey JV et al., PNAS 2007 — ADORA2A and caffeine sensitivity",
-      "NIH fact sheet — caffeine metabolism and sleep",
+      "Cornelis MC et al., JAMA 2006 - CYP1A2, caffeine and metabolism",
+      "Retey JV et al., PNAS 2007 - ADORA2A and caffeine sensitivity",
+      "NIH fact sheet - caffeine metabolism and sleep",
     ],
     faqs: [
       {
@@ -267,9 +267,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Sneha Iyer, metabolic geneticist (10 yrs)",
     sources: [
-      "Grant SFA et al., Nature Genetics 2006 — TCF7L2 and type 2 diabetes",
-      "Falchi M et al., Nature Genetics 2014 — AMY1 copy number and metabolism",
-      "ICMR-INDIAB — diabetes prevalence and onset age in India",
+      "Grant SFA et al., Nature Genetics 2006 - TCF7L2 and type 2 diabetes",
+      "Falchi M et al., Nature Genetics 2014 - AMY1 copy number and metabolism",
+      "ICMR-INDIAB - diabetes prevalence and onset age in India",
     ],
     faqs: [
       {
@@ -314,9 +314,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Rohan Desai, gastroenterology and genetics (8 yrs)",
     sources: [
-      "Enattah NS et al., Nature Genetics 2002 — MCM6 variant and lactase persistence",
-      "Gallego Romero I et al., Mol Biol Evol 2012 — lactase persistence in India",
-      "NIH / NIDDK fact sheet — lactose intolerance",
+      "Enattah NS et al., Nature Genetics 2002 - MCM6 variant and lactase persistence",
+      "Gallego Romero I et al., Mol Biol Evol 2012 - lactase persistence in India",
+      "NIH / NIDDK fact sheet - lactose intolerance",
     ],
     faqs: [
       {
@@ -357,9 +357,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Kavita Menon, clinical nutrition and genetics (13 yrs)",
     sources: [
-      "ICMR / Indian studies — high prevalence of vitamin D and B12 deficiency",
-      "Frosst P et al., Nature Genetics 1995 — MTHFR variant and folate metabolism",
-      "Hazra A et al., Nature Genetics 2008 — FUT2 and vitamin B12 levels",
+      "ICMR / Indian studies - high prevalence of vitamin D and B12 deficiency",
+      "Frosst P et al., Nature Genetics 1995 - MTHFR variant and folate metabolism",
+      "Hazra A et al., Nature Genetics 2008 - FUT2 and vitamin B12 levels",
     ],
     faqs: [
       {
@@ -404,9 +404,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Arjun Reddy, sports geneticist (9 yrs)",
     sources: [
-      "Yang N et al., American Journal of Human Genetics 2003 — ACTN3 and athletic performance",
-      "Montgomery HE et al., Nature 1998 — ACE gene and physical performance",
-      "NIH / sports science reviews — variability in resistance training response",
+      "Yang N et al., American Journal of Human Genetics 2003 - ACTN3 and athletic performance",
+      "Montgomery HE et al., Nature 1998 - ACE gene and physical performance",
+      "NIH / sports science reviews - variability in resistance training response",
     ],
     faqs: [
       {
@@ -447,8 +447,8 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Nikhil Joshi, sports medicine and genetics (10 yrs)",
     sources: [
-      "September AV et al., British Journal of Sports Medicine 2009 — COL5A1 and tendon injury",
-      "Posthumus M et al., 2009 — collagen genes and ligament injury risk",
+      "September AV et al., British Journal of Sports Medicine 2009 - COL5A1 and tendon injury",
+      "Posthumus M et al., 2009 - collagen genes and ligament injury risk",
       "NIH / GDF5 osteoarthritis and joint association studies",
     ],
     faqs: [
@@ -490,9 +490,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Priya Sharma, exercise physiology and genetics (8 yrs)",
     sources: [
-      "Stein DJ et al. — COMT and stress hormone clearance reviews",
-      "Fishman D et al., J Clin Invest 1998 — IL6 variant and inflammation",
-      "WHO — iron and B12 deficiency prevalence in India",
+      "Stein DJ et al. - COMT and stress hormone clearance reviews",
+      "Fishman D et al., J Clin Invest 1998 - IL6 variant and inflammation",
+      "WHO - iron and B12 deficiency prevalence in India",
     ],
     faqs: [
       {
@@ -533,9 +533,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Anjali Verma, sleep medicine and genetics (11 yrs)",
     sources: [
-      "Patke A et al., Cell 2017 — CRY1 variant and delayed sleep phase",
-      "Jones SE et al., Nature Communications 2019 — chronotype GWAS, ~700,000 participants",
-      "NHS / NIH guidance — adult sleep duration recommendations",
+      "Patke A et al., Cell 2017 - CRY1 variant and delayed sleep phase",
+      "Jones SE et al., Nature Communications 2019 - chronotype GWAS, ~700,000 participants",
+      "NHS / NIH guidance - adult sleep duration recommendations",
     ],
     faqs: [
       {
@@ -577,9 +577,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Sameer Khan, psychiatric genetics (12 yrs)",
     sources: [
-      "Binder EB et al., Nature Genetics 2004 — FKBP5 and stress response",
-      "COMT Val158Met reviews — dopamine clearance and stress reactivity",
-      "WHO / NIMHANS guidance — stress, burnout and mental health",
+      "Binder EB et al., Nature Genetics 2004 - FKBP5 and stress response",
+      "COMT Val158Met reviews - dopamine clearance and stress reactivity",
+      "WHO / NIMHANS guidance - stress, burnout and mental health",
     ],
     faqs: [
       {
@@ -620,9 +620,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Leela Pillai, pharmacogenomics and psychiatry (10 yrs)",
     sources: [
-      "Alsene K et al., Neuropsychopharmacology 2003 — ADORA2A and caffeine-induced anxiety",
-      "Cornelis MC et al., JAMA 2006 — CYP1A2 caffeine metabolism",
-      "NIH fact sheet — caffeine, anxiety and individual sensitivity",
+      "Alsene K et al., Neuropsychopharmacology 2003 - ADORA2A and caffeine-induced anxiety",
+      "Cornelis MC et al., JAMA 2006 - CYP1A2 caffeine metabolism",
+      "NIH fact sheet - caffeine, anxiety and individual sensitivity",
     ],
     faqs: [
       {
@@ -664,9 +664,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Harshad Patel, internal medicine and genetics (14 yrs)",
     sources: [
-      "WHO — iron deficiency anaemia in India",
-      "Benyamin B et al., Nature Communications 2014 — TMPRSS6 and iron",
-      "ICMR National Nutrition guidance — B12 and folate in Indian diets",
+      "WHO - iron deficiency anaemia in India",
+      "Benyamin B et al., Nature Communications 2014 - TMPRSS6 and iron",
+      "ICMR National Nutrition guidance - B12 and folate in Indian diets",
     ],
     faqs: [
       {
@@ -711,9 +711,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Ritu Bansal, genetic counsellor (9 yrs)",
     sources: [
-      "CDC / NIH — family health history as a risk-assessment tool",
-      "ICMR-INDIAB — early-onset diabetes and family clustering in India",
-      "ICMR guidance — thalassemia and inherited blood disorders in India",
+      "CDC / NIH - family health history as a risk-assessment tool",
+      "ICMR-INDIAB - early-onset diabetes and family clustering in India",
+      "ICMR guidance - thalassemia and inherited blood disorders in India",
     ],
     faqs: [
       {
@@ -754,9 +754,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Manish Agarwal, endocrinology and genetics (13 yrs)",
     sources: [
-      "Grant SFA et al., Nature Genetics 2006 — TCF7L2 and type 2 diabetes",
-      "ICMR-INDIAB — diabetes prevalence and onset in India",
-      "IDF / WHO — family history and type 2 diabetes risk",
+      "Grant SFA et al., Nature Genetics 2006 - TCF7L2 and type 2 diabetes",
+      "ICMR-INDIAB - diabetes prevalence and onset in India",
+      "IDF / WHO - family history and type 2 diabetes risk",
     ],
     faqs: [
       {
@@ -801,9 +801,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Deepa Krishnan, molecular geneticist (10 yrs)",
     sources: [
-      "NIH / National Human Genome Research Institute — what is a gene",
-      "Human Genome Project — gene count and human variation",
-      "NHS genetics information — genes and inheritance",
+      "NIH / National Human Genome Research Institute - what is a gene",
+      "Human Genome Project - gene count and human variation",
+      "NHS genetics information - genes and inheritance",
     ],
     faqs: [
       {
@@ -844,9 +844,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Aishwarya Nanda, genetic counsellor (8 yrs)",
     sources: [
-      "NHGRI / NIH — interpreting genetic risk and polygenic scores",
-      "Martin AR et al., Nature Genetics 2019 — polygenic scores and population bias",
-      "NHS guidance — limits of consumer genetic testing",
+      "NHGRI / NIH - interpreting genetic risk and polygenic scores",
+      "Martin AR et al., Nature Genetics 2019 - polygenic scores and population bias",
+      "NHS guidance - limits of consumer genetic testing",
     ],
     faqs: [
       {
@@ -887,9 +887,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Tara Sundaram, epigenetics researcher (11 yrs)",
     sources: [
-      "NIH / National Human Genome Research Institute — epigenetics basics",
-      "Heijmans BT et al., PNAS 2008 — prenatal nutrition and epigenetic effects",
-      "WHO — maternal nutrition and developmental origins of health",
+      "NIH / National Human Genome Research Institute - epigenetics basics",
+      "Heijmans BT et al., PNAS 2008 - prenatal nutrition and epigenetic effects",
+      "WHO - maternal nutrition and developmental origins of health",
     ],
     faqs: [
       {
@@ -930,9 +930,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Karthik Raman, pharmacogenomics specialist (10 yrs)",
     sources: [
-      "Brooks PJ et al., PLoS Medicine 2009 — ALDH2, alcohol and cancer risk",
-      "Edenberg HJ, Alcohol Research 2007 — ADH and ALDH gene variants",
-      "WHO / IARC — acetaldehyde and alcohol as carcinogens",
+      "Brooks PJ et al., PLoS Medicine 2009 - ALDH2, alcohol and cancer risk",
+      "Edenberg HJ, Alcohol Research 2007 - ADH and ALDH gene variants",
+      "WHO / IARC - acetaldehyde and alcohol as carcinogens",
     ],
     faqs: [
       {
@@ -977,9 +977,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Suresh Nair, cardiology and genetics (15 yrs)",
     sources: [
-      "Nordestgaard BG et al., European Heart Journal 2013 — familial hypercholesterolemia",
-      "Mahley RW, Rall SC, Annual Review Genomics 2000 — APOE and lipid metabolism",
-      "ICMR / cardiology guidance — premature heart disease in South Asians",
+      "Nordestgaard BG et al., European Heart Journal 2013 - familial hypercholesterolemia",
+      "Mahley RW, Rall SC, Annual Review Genomics 2000 - APOE and lipid metabolism",
+      "ICMR / cardiology guidance - premature heart disease in South Asians",
     ],
     faqs: [
       {
@@ -1024,9 +1024,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Pooja Bhatt, metabolic medicine and genetics (12 yrs)",
     sources: [
-      "Yajnik CS et al. — the thin-fat Indian phenotype studies",
-      "WHO Expert Consultation, Lancet 2004 — lower BMI cut-offs for Asians",
-      "ICMR-INDIAB — central obesity and metabolic risk in Indians",
+      "Yajnik CS et al. - the thin-fat Indian phenotype studies",
+      "WHO Expert Consultation, Lancet 2004 - lower BMI cut-offs for Asians",
+      "ICMR-INDIAB - central obesity and metabolic risk in Indians",
     ],
     faqs: [
       {
@@ -1071,9 +1071,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Neha Gupta, sleep and metabolic medicine (9 yrs)",
     sources: [
-      "Spiegel K et al., Annals of Internal Medicine 2004 — sleep loss, leptin and ghrelin",
-      "Frayling TM et al., Science 2007 — FTO and appetite",
-      "NIH / NHS — stress, cortisol and eating behaviour",
+      "Spiegel K et al., Annals of Internal Medicine 2004 - sleep loss, leptin and ghrelin",
+      "Frayling TM et al., Science 2007 - FTO and appetite",
+      "NIH / NHS - stress, cortisol and eating behaviour",
     ],
     faqs: [
       {
@@ -1120,8 +1120,8 @@ export const tiles: SeedTile[] = [
       "Dr. Farah Sheikh, haematology and genetic counselling (13 yrs)",
     sources: [
       "ICMR guidance on thalassemia screening and prevention in India",
-      "Thalassaemia International Federation — carrier screening guidelines",
-      "WHO — haemoglobin disorders and carrier prevalence",
+      "Thalassaemia International Federation - carrier screening guidelines",
+      "WHO - haemoglobin disorders and carrier prevalence",
     ],
     faqs: [
       {
@@ -1166,9 +1166,9 @@ export const tiles: SeedTile[] = [
     ],
     reviewedBy: "Dr. Vivek Menon, clinical molecular geneticist (11 yrs)",
     sources: [
-      "Tandy-Connor S et al., Genetics in Medicine 2018 — false positives in consumer DNA tests",
-      "Martin AR et al., Nature Genetics 2019 — population bias in genetic risk scores",
-      "NHS / FDA guidance — limits of direct-to-consumer genetic testing",
+      "Tandy-Connor S et al., Genetics in Medicine 2018 - false positives in consumer DNA tests",
+      "Martin AR et al., Nature Genetics 2019 - population bias in genetic risk scores",
+      "NHS / FDA guidance - limits of direct-to-consumer genetic testing",
     ],
     faqs: [
       {
@@ -1195,5 +1195,57 @@ export const tiles: SeedTile[] = [
       "direct to consumer DNA test",
     ],
     order: 4,
+  },
+  {
+    slug: "mosquitoes-bite-you-genetics",
+    title: "Why do mosquitoes feast on you and ignore your friend?",
+    rowSlug: "food-and-gut",
+    runtime: "5 min read",
+    hook: "Same room, same evening; you are covered in bites and they are not.",
+    shortAnswer:
+      "Mosquitoes bite you more than your friend because your body advertises itself differently, and a surprisingly large part of that advertising is genetic: twin studies suggest your attractiveness to mosquitoes is roughly 60 to 80% heritable, shaped by the carbon dioxide you exhale, the chemistry of your skin and your body heat, so it was never about your 'sweet blood'.",
+    body: "Mosquitoes bite you more than your friend because your body advertises itself differently, and a surprisingly large part of that advertising is genetic. Twin studies suggest your attractiveness to mosquitoes is roughly 60 to 80% heritable, putting it in the same league as height. The signals that draw them, the carbon dioxide you exhale, the chemistry of your skin, and your body heat, are all shaped by genes you never chose. So if you have spent every monsoon convinced that mosquitoes single you out, you are not imagining it, and it was never about your 'sweet blood'.\n\nIt starts with your breath. Mosquitoes are essentially tiny carbon dioxide trackers. They can detect the plume of CO2 you exhale from several metres away and use it to lock onto a living target. Bigger bodies and higher metabolic rates exhale more, which is partly why adults get bitten more than small children, and why you become a beacon right after climbing a flight of stairs or finishing a workout. Some of your baseline output here is set by your build and metabolic rate, both of which carry a genetic signature. You cannot consciously change how much you breathe out, which is the first reason this feels so unfair.\n\nThen your skin closes the deal. Up close, the real decider is the cocktail of chemicals your skin releases. Your body emits compounds like lactic acid, ammonia, and various fatty acids, and crucially, the community of bacteria living on your skin transforms your sweat into a specific personal scent that a mosquito reads like a name tag. Genes influence both your sweat composition and which bacteria flourish on you. People who naturally emit more of certain attractive compounds are simply easier to find. One well-known study found that people who were highly attractive to mosquitoes stayed that way consistently across repeated tests, which strongly suggests a stable, built-in chemical signature rather than the bad luck of a single evening.\n\nThis is the part that explains the dinner-table mystery. Two people sit side by side, eat the same food, drink the same water, and one gets bitten ten times while the other walks away untouched. The difference is not behaviour. It is the broadcast each body is putting out, and that broadcast is largely genetic.\n\nBlood type may play a small supporting role. Some research suggests people with type O blood get bitten somewhat more than other blood groups, possibly because a majority of people secrete blood-type markers through their skin, giving mosquitoes another cue. The evidence here is softer and less consistent than the skin-chemistry findings, so it is best treated as a minor supporting actor rather than the lead. If you are type O and feel persecuted, the bigger story is still your skin and your breath, not your blood group alone.\n\nWhy do some people barely react to bites while others swell up? Worth separating two different things people lump together: how often you get bitten, and how badly you react. The swelling, itching, and redness after a bite are your immune system responding to proteins in mosquito saliva, and that response varies enormously from person to person. Someone can be bitten constantly yet barely react, while another person is rarely bitten but reacts dramatically to each one. So the friend who 'never gets bitten' may simply be getting bitten without the visible fuss. Both traits, attractiveness and reactivity, are individual to your biology.\n\nWhat this means at your next outdoor dinner. You cannot rewrite your skin chemistry, but you can jam the signal. Repellents containing DEET or picaridin work by scrambling a mosquito's ability to read you, and they are the most reliable tools available regardless of your genetics. Covering exposed skin at dusk, when biting activity peaks, genuinely helps. And no, eating raw garlic or loading up on vitamin B will not build an invisible force field, because both have been tested and neither holds up. Standing fans on a balcony actually work better than most folk remedies, because mosquitoes are weak fliers and struggle against moving air while also losing your CO2 trail.\n\nIf you have spent your life believing mosquitoes love you specifically, you were right, and now you know it was never in your head. It was in your genes and on your skin. The takeaway: your appeal to mosquitoes is largely inherited and remarkably consistent across your life. You cannot change the broadcast your body sends out, but you can block the receiver with a proven repellent, smart timing, and a bit of moving air.",
+    genesInPlay: ["ABCC11", "ABO", "HLA"],
+    keyTakeaways: [
+      "Attractiveness to mosquitoes is roughly 60 to 80% heritable, like height.",
+      "Exhaled CO2 from your build and metabolic rate draws mosquitoes from metres away.",
+      "Skin chemistry and your personal bacterial scent are the real decider, and both are genetic.",
+      "How often you get bitten differs from how badly you react; DEET or picaridin, dusk cover and a fan beat folk remedies.",
+    ],
+    reviewedBy: "Dr. Anjali Verma, sleep medicine and genetics (11 yrs)",
+    sources: [
+      "Fernandez-Grandon GM et al., PLOS ONE 2015 - heritability of attractiveness to mosquitoes",
+      "Verhulst NO et al., PLOS ONE 2011 - skin bacteria and mosquito attractiveness",
+      "WHO / NIH guidance - DEET and picaridin repellents and mosquito-borne disease prevention",
+    ],
+    faqs: [
+      {
+        q: "Can I become less attractive to mosquitoes over time?",
+        a: "Your baseline appeal is fairly stable, but proven repellents reliably mask your signal regardless of your genetics.",
+      },
+      {
+        q: "Does sweet blood or eating sugar attract mosquitoes?",
+        a: "No. 'Sweet blood' is a myth. Skin chemistry and exhaled carbon dioxide do the attracting, not your dessert or your sugar intake.",
+      },
+      {
+        q: "Why do bites swell more on some people?",
+        a: "That is your immune response to mosquito saliva, which varies widely between people, and it is separate from how often you actually get bitten.",
+      },
+      {
+        q: "Do natural remedies like garlic or vitamin B work?",
+        a: "No reliable evidence supports them. Repellents with DEET or picaridin, covering up at dusk, and a fan are far more effective.",
+      },
+    ],
+    keywords: [
+      "why mosquitoes bite me more",
+      "mosquito attraction genetics",
+      "ABCC11 body odour gene",
+      "blood type mosquito bites",
+      "carbon dioxide mosquito attraction",
+      "sweet blood mosquito myth",
+      "DEET picaridin repellent",
+      "mosquito bites South Asia monsoon",
+    ],
+    order: 0,
   },
 ];
