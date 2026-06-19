@@ -12,6 +12,7 @@ const tileCard = `{
   "image": image.asset->url,
   "rowTitle": row->title,
   "rowSlug": row->slug.current,
+  updatedAt,
   order
 }`;
 
