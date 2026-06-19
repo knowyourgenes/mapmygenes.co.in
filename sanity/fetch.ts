@@ -24,6 +24,7 @@ export type TileCard = {
   image?: string;
   rowTitle?: string;
   rowSlug?: string;
+  updatedAt?: string;
   order?: number;
 };
 
