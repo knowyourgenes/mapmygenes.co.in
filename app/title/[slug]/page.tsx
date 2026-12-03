@@ -119,7 +119,7 @@ export default async function TitlePage({
     <SiteChrome content={content} index={index}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
       <section className="title-hero section">
@@ -163,7 +163,9 @@ export default async function TitlePage({
               <img
                 className="title-banner__img"
                 src={`${tile.image}?w=1200&h=560&fit=crop&auto=format`}
-                alt=""
+                alt={`Cover image for ${tile.title}`}
+                width={1200}
+                height={560}
               />
             ) : null}
           </div>
