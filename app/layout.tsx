@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://mapmygenes.co.in"),
   title: {
     default: "mapmygenes.co.in · binge your biology",
     template: "%s · mapmygenes.co.in",

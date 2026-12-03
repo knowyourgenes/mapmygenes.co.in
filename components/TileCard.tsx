@@ -11,7 +11,9 @@ export default function TileCard({ tile }: { tile: TileT }) {
           <img
             className="tile__img"
             src={`${tile.image}?w=560&h=315&fit=crop&auto=format`}
-            alt=""
+            alt={`Cover image for ${tile.title}`}
+            width={560}
+            height={315}
             loading="lazy"
           />
         ) : null}
